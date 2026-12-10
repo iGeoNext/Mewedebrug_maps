@@ -111,6 +111,50 @@
     "latitude": 51.83008632,
     "longitude": 4.94327161
    }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.94282255,
+     51.82883257
+    ]
+   },
+   "properties": {
+    "name": "TS6",
+    "type": "total_station",
+    "easting_rd": 124367.2372,
+    "northing_rd": 426785.77,
+    "height": 6.8667,
+    "timestamp": "05/06/2026 10:00",
+    "local_y": 2211.587858,
+    "local_x": 5531.917853,
+    "latitude": 51.82883257,
+    "longitude": 4.94282255
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.94321775,
+     51.82877339
+    ]
+   },
+   "properties": {
+    "name": "TS7",
+    "type": "total_station",
+    "easting_rd": 124394.44,
+    "northing_rd": 426779.019,
+    "height": 6.7154,
+    "timestamp": "05/06/2026 10:00",
+    "local_y": 2236.591081,
+    "local_x": 5519.252726,
+    "latitude": 51.82877339,
+    "longitude": 4.94321775
+   }
   }
  ]
 }
